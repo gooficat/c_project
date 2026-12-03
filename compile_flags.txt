@@ -4,5 +4,5 @@
 -Wextra
 -Wpedantic
 -Werror
--std=c23
--I./inc
+-ansi
+-I./src
